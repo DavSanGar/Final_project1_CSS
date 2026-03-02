@@ -1,0 +1,338 @@
+$font-primary: "Poppins", sans-serif;
+$color-primary: #264065;
+$color-secondary: #ffffff;
+$color-terciary: #909090;
+$color-quaternary: #070d15;
+$background-color: #faf8f5;
+$color-rectangle: #a9d6cb;
+
+.container {
+  max-width: 1920px;
+  max-height: 820px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+  position: relative;
+  padding: 25px;
+  font-family: $font-primary;
+  color: $color-primary;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  z-index: -10;
+}
+
+.bg-gray {
+  flex: 6;
+  background-color: $background-color;
+}
+
+.bg-green {
+  flex: 4;
+  position: relative;
+  background-image: url("/src/assets/img/Rectangle.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.bg-green::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("/src/assets/img/Vector.svg");
+  background-repeat: no-repeat;
+  background-position: -40% 30%;
+  background-size: 65%;
+  opacity: 0.1;
+}
+
+.hero-content {
+  width: 1920px;
+  height: 820px;
+  .women {
+    position: absolute;
+    bottom: -250px;
+    right: 180px;
+    height: 125%;
+    z-index: 10;
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.logo img {
+  margin: 0;
+  padding: 0;
+  width: 211px;
+  height: 54px;
+  box-sizing: border-box;
+}
+
+.ul-header .list-header {
+  width: 558px;
+  height: 27px;
+  margin-left: 0;
+  padding: 0;
+  display: flex;
+  list-style: none;
+  gap: 45px;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  z-index: 30;
+  position: relative;
+  li a:hover {
+    color: $color-rectangle;
+    transition: color 0.5s ease;
+  }
+  img {
+    margin: 0;
+    padding: 0;
+    vertical-align: top-middle;
+  }
+}
+
+.ul-header a {
+  display: flex;
+  text-decoration: none;
+  color: $color-primary;
+}
+
+.icons ul {
+  margin-right: 260px;
+  margin-top: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  align-items: center;
+  gap: 32px;
+  position: relative;
+  z-index: 50;
+  a {
+    text-decoration: none;
+    color: $color-primary;
+    font-size: 18px;
+    &:hover {
+      color: $color-secondary;
+      transition: color 0.5s ease;
+    }
+  }
+
+  a.lupa img:hover {
+    filter: invert(21%) sepia(29%) saturate(1065%) hue-rotate(176deg)
+      brightness(94%) contrast(91%) !important;
+  }
+
+  a.bag img:hover {
+    filter: invert(21%) sepia(29%) saturate(1065%) hue-rotate(176deg)
+      brightness(94%) contrast(91%) !important;
+  }
+
+  .button-icons {
+    background-color: $color-primary;
+    width: 149px;
+    height: 60px;
+    border-radius: 30px;
+  }
+  button:hover {
+    background-color: $color-quaternary;
+    transition: background-color 0.8s ease;
+  }
+  .a-button {
+    color: $color-secondary;
+  }
+}
+
+.icons li:nth-of-type(2) {
+  padding-right: 40px;
+}
+
+.h1-hero {
+  width: 809px;
+  height: 338px;
+  box-sizing: border-box;
+  margin-left: 75px;
+  margin-top: 100px;
+  .h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0;
+  }
+  .p-hero {
+    font-size: 24px;
+    font-weight: 400;
+    color: $color-terciary;
+    margin-bottom: 40px;
+    padding-right: 10px;
+  }
+  .button-hero {
+    width: 452px;
+    height: 60px;
+    display: flex;
+  }
+  .button-bn {
+    width: 180px;
+    height: 60px;
+    margin: 0;
+    padding: 0;
+    border: 1px solid;
+    border-radius: 30px;
+    font-size: 18px;
+    background-color: $color-primary;
+    box-sizing: border-box;
+    &:hover {
+      background-color: $color-quaternary;
+      transition: background-color 0.8s ease;
+    }
+  }
+  .bn {
+    text-decoration: none;
+    color: $color-secondary;
+    font-family: $font-primary;
+  }
+}
+
+div.wv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 240px;
+  height: 60px;
+  gap: 10px;
+  z-index: 20;
+  a {
+    text-decoration: none;
+    color: $color-primary;
+    font-size: 18px;
+    &:hover {
+      color: $color-rectangle;
+      transition: color 0.5 ease;
+    }
+  }
+  img {
+    margin: 0;
+    padding: 0;
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.d ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  width: 643px;
+  height: 284px;
+  background-color: $color-secondary;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  border-radius: 25px;
+  li {
+    display: flex;
+    width: 145px;
+    height: 220px;
+    margin: 15px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+  }
+  img {
+    width: 56px;
+    height: 56px;
+  }
+  h5 {
+    margin: 0;
+    padding: 0;
+    font-size: 36px;
+    font-weight: 500;
+  }
+  p {
+    margin: 0;
+    padding: 0;
+    font-size: 18px;
+    font-weight: 500;
+  }
+}
+
+.details {
+  position: absolute;
+  margin-top: 150px;
+}
+
+.opinion1 {
+  position: absolute;
+  width: 435px;
+  height: 230px;
+  padding: 20px 30px;
+  box-sizing: border-box;
+  margin-left: 1260px;
+  margin-top: -90px;
+  border-radius: 20px;
+  background-color: #ffffff70;
+  backdrop-filter: blur(10px);
+  .op1 {
+    margin: 0;
+    padding: 0;
+    font-size: 18px;
+    font-weight: 400;
+    color: $color-quaternary;
+  }
+  .ps1 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+  }
+  .span1 {
+    font-size: 18px;
+    font-weight: bold;
+    color: $color-primary;
+  }
+}
+
+.opinion2 {
+  position: absolute;
+  width: 435px;
+  height: 230px;
+  padding: 20px 40px;
+  box-sizing: border-box;
+  margin-left: 1130px;
+  margin-top: 210px;
+  border-radius: 20px;
+  background-color: #ffffff70;
+  backdrop-filter: blur(10px);
+  z-index: 200;
+  .op2 {
+    margin: 0;
+    padding: 0;
+    font-size: 18px;
+    font-weight: 400;
+    color: $color-quaternary;
+  }
+  .ps2 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+  }
+  .span2 {
+    font-size: 18px;
+    font-weight: bold;
+    color: $color-primary;
+  }
+}
